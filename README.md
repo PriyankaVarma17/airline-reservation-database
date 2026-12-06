@@ -125,3 +125,7 @@ Tested on MySQL-compatible MariaDB 10.11.
 
 ## Tools
 MySQL / MariaDB · SQL (DDL, DML, joins, CTEs, window functions, views, triggers, stored procedures, transactions) · Python (data generation)
+
+## Author
+
+**Priyanka Varma**, Data Scientist based in Sydney, Australia · [GitHub](https://github.com/PriyankaVarma17) · [LinkedIn](https://www.linkedin.com/in/priyanka-varma-177865290)
